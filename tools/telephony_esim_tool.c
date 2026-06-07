@@ -152,7 +152,7 @@ static void on_tapi_client_ready(const char* client_name, void* user_data)
 
     if (client_name == NULL && user_data == NULL) {
         if (g_context != NULL) {
-            syslog(LOG_ERR, "recieve dbus disconnected msg, free tapi g_context");
+            syslog(LOG_ERR, "receive dbus disconnected msg, free tapi g_context");
             tapi_close(g_context);
             g_context = NULL;
         }
